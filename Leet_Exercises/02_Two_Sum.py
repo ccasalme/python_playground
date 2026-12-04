@@ -25,7 +25,7 @@ class Solution:
                 # Returning immediately terminates the function.
 
                 return [num_to_index[complement], index]
-                        # Store the current number and its corresponding index
+            # Store the current number and its corresponding index
             # for subsequent iterations.
             # This occurs after the complement check to prevent
             # using the same element twice.
@@ -43,5 +43,5 @@ solution = Solution()
 # Pass a list of integers and a target value of 9 as arguments.
 # Print the returned indices of the two numbers that sum to the target.
 print(solution.twoSum([2, 7, 11, 15], 9))  # Output: [0, 1]
-    
+
 
