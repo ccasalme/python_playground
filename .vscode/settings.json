@@ -1,0 +1,13 @@
+{
+	"files.insertFinalNewline": true,
+	"files.trimTrailingWhitespace": true,
+	"editor.tabSize": 4,
+	"editor.insertSpaces": true,
+	"pylint.enabled": true,
+	"pylint.args": [
+		"--disable=missing-module-docstring",
+		"--disable=missing-function-docstring",
+		"--disable=missing-class-docstring",
+		"--disable=invalid-name"
+	]
+}
